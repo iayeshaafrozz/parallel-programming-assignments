@@ -17,5 +17,5 @@ The original examples share simple numbers. This app uses branch sales data, sen
 ## How to Run
 
 ```bash
-mpiexec -n 4 python3 sales_report.py
+mpiexec --oversubscribe -n 4 python3 sales_report.py
 ```
